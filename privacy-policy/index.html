@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krillion Privacy Policy</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1C1C1C;
+            background: #FAFAFA;
+            padding: 40px 20px;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+            background: #FFFFFF;
+            padding: 48px 40px;
+            border-radius: 16px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+        }
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 4px;
+            color: #1C1C1C;
+        }
+        .effective-date {
+            font-size: 14px;
+            color: #888;
+            margin-bottom: 24px;
+        }
+        .intro {
+            font-size: 16px;
+            color: #444;
+            margin-bottom: 32px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #E8E8E8;
+        }
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin-top: 32px;
+            margin-bottom: 12px;
+            color: #1C1C1C;
+        }
+        p { margin-bottom: 14px; font-size: 15px; color: #333; }
+        ul, ol { margin: 12px 0; padding-left: 24px; }
+        li { margin-bottom: 8px; font-size: 15px; color: #333; }
+        strong { font-weight: 600; }
+        .highlight {
+            background: #E8F5E9;
+            padding: 2px 6px;
+            border-radius: 4px;
+            font-weight: 600;
+        }
+        .footer {
+            margin-top: 40px;
+            padding-top: 24px;
+            border-top: 1px solid #E8E8E8;
+            font-style: italic;
+            font-size: 14px;
+            color: #888;
+        }
+        @media (max-width: 600px) {
+            body { padding: 16px 12px; }
+            .container { padding: 32px 24px; }
+            h1 { font-size: 24px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Krillion Privacy Policy</h1>
+        <p class="effective-date">Effective Date: March 1, 2026</p>
+        <p class="intro">Krillion is a privacy-first AI assistant. This policy explains what data the app accesses, how it is processed, and how it is stored.</p>
+
+        <h2>On-Device AI Processing</h2>
+        <p>All AI processing happens entirely on your device. Krillion uses Apple Foundation Models and Qwen 3-4B, both of which run locally. <span class="highlight">No data is sent to Anthropic, OpenAI, or any cloud-based AI service.</span> Your conversations, queries, and personal information never leave your device for AI processing.</p>
+
+        <h2>What Data Krillion Accesses</h2>
+        <p>Krillion accesses device data only through its plugin system, and only when you ask it to. Each plugin requires your explicit permission via standard iOS prompts.</p>
+        <ul>
+            <li><strong>Calendar</strong> (EventKit) — Read-only access to your calendar events. Krillion cannot create, modify, or delete events.</li>
+            <li><strong>Contacts</strong> (CNContact) — Read-only search of your contacts. Krillion cannot modify your address book.</li>
+            <li><strong>Reminders</strong> (EventKit) — Read and write access to create reminders on your behalf.</li>
+            <li><strong>Photos</strong> (PhotoKit) — Read-only access to search and display photos. Krillion cannot modify or delete your photos.</li>
+            <li><strong>Weather</strong> (WeatherKit) — Uses your location to provide weather conditions and forecasts. Location data stays on your device.</li>
+            <li><strong>Location</strong> (CoreLocation) — Used for weather and nearby place searches. Your location is never sent to external servers.</li>
+        </ul>
+
+        <h2>Web Search</h2>
+        <p>When you ask Krillion to search the web, your search query is sent to DuckDuckGo. DuckDuckGo does not track users or build personal profiles. Search results are returned to your device and processed locally by the on-device AI. No other search providers or services are contacted.</p>
+
+        <h2>Local Storage</h2>
+        <p>All conversations and memories are stored on your device using SwiftData. This data is <strong>not backed up to iCloud by default</strong> and is not accessible to other apps. You have full control over your stored data.</p>
+
+        <h2>No Analytics, No Tracking, No Ads</h2>
+        <p>Krillion contains <span class="highlight">zero third-party analytics SDKs</span>. There is no user behavior tracking, no telemetry, no crash reporting to external services, and no advertising of any kind.</p>
+
+        <h2>Data Deletion</h2>
+        <p>You can delete all of your data at any time:</p>
+        <ul>
+            <li><strong>Settings &gt; Clear All Conversations</strong> — Removes all conversation history.</li>
+            <li><strong>Settings &gt; Clear All Memories</strong> — Removes all stored memories.</li>
+        </ul>
+        <p>Deletion is immediate and permanent. There are no cloud backups to clean up.</p>
+
+        <h2>Third-Party Services</h2>
+        <p>Krillion connects to exactly one external service, and only when you initiate the action:</p>
+        <ol>
+            <li><strong>DuckDuckGo</strong> — For web search queries.</li>
+        </ol>
+        <p>No other external servers, APIs, or services are contacted.</p>
+
+        <h2>Changes to This Policy</h2>
+        <p>If this policy is updated, the revised version will be included in the app update. The effective date at the top of this page will reflect the latest revision.</p>
+
+        <h2>Contact</h2>
+        <p>If you have questions about this privacy policy, contact us at:</p>
+        <p><strong>privacy@krillion.app</strong></p>
+
+        <p class="footer">Krillion is designed so your data stays yours. Everything runs on your device, and nothing is shared unless you explicitly ask for it.</p>
+    </div>
+</body>
+</html>
