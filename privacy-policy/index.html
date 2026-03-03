@@ -89,6 +89,7 @@
             <li><strong>Photos</strong> (PhotoKit) — Read-only access to search and display photos. Krillion cannot modify or delete your photos.</li>
             <li><strong>Weather</strong> (WeatherKit) — Uses your location to provide weather conditions and forecasts. Location data stays on your device.</li>
             <li><strong>Location</strong> (CoreLocation) — Used for weather and nearby place searches. Your location is never sent to external servers.</li>
+            <li><strong>Notion</strong> — If you connect your Notion account, Krillion can search and read pages you've shared with it, and create new pages on your behalf. Your access token is stored securely in the device Keychain.</li>
         </ul>
 
         <h2>Web Search</h2>
@@ -109,9 +110,10 @@
         <p>Deletion is immediate and permanent. There are no cloud backups to clean up.</p>
 
         <h2>Third-Party Services</h2>
-        <p>Krillion connects to exactly one external service, and only when you initiate the action:</p>
+        <p>Krillion connects to exactly two external services, and only when you initiate the action:</p>
         <ol>
             <li><strong>DuckDuckGo</strong> — For web search queries.</li>
+            <li><strong>Notion API</strong> — For searching and reading your Notion pages, only if you connect your account.</li>
         </ol>
         <p>No other external servers, APIs, or services are contacted.</p>
 
